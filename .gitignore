@@ -1,0 +1,14 @@
+# Security - Keys and Secrets
+*.pem
+*.key
+*.env
+
+# System & IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
